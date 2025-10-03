@@ -1,0 +1,183 @@
+!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width,initial-scale=1" />
+ <title>Disha Jaiswal · Web Developer</title>
+ <style>
+   :root{
+     --bg:#0f172a;           /* dark background */
+     --card:#0b1225;         /* dark card */
+     --text:#e5e7eb;         /* light text */
+     --muted:#94a3b8;        /* slate-400 */
+     --primary:#818cf8;      /* indigo-400 */
+     --border:rgba(148,163,184,.15);
+     --radius:12px;
+     --container:1120px;
+   }
+   *{box-sizing:border-box}
+   html{scroll-behavior:smooth}
+   body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+   a{color:var(--primary);text-decoration:none}
+   a:hover{text-decoration:underline}
+   .container{max-width:var(--container);margin:0 auto;padding:0 20px}
+   .sr-only{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+   header{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.8);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--border)}
+   .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+   .brand{display:inline-flex;align-items:center;gap:8px}
+   .badge{display:inline-grid;place-items:center;height:36px;width:36px;border:1px solid var(--border);border-radius:999px;background:#0a1021;color:var(--primary);font-weight:700}
+   .menu{display:none;gap:6px}
+   .menu a{padding:8px 10px;border-radius:8px;color:var(--muted)}
+   .menu a:hover{color:var(--text);background:rgba(129,140,248,.08)}
+   .cta{display:inline-flex;align-items:center;padding:8px 12px;border-radius:10px;background:var(--primary);color:#0b1020;font-weight:600}
+   .hero{padding:80px 0}
+   .grid{display:grid;gap:32px}
+   .g-2{grid-template-columns:1fr}
+   @media (min-width:930px){.g-2{grid-template-columns:1.1fr .9fr}}
+   h1{margin:16px 0 0;font-size:clamp(34px,5vw,56px);line-height:1.05}
+   .subtitle{margin-top:6px;font-weight:600;color:var(--muted)}
+   .lead{margin-top:18px;max-width:720px;line-height:1.7;color:var(--muted)}
+   .actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+   .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;font-weight:600}
+   .btn.primary{background:var(--primary);color:#0b1020}
+   .btn.ghost{border:1px solid var(--border);color:var(--text)}
+   .avatar{position:relative;max-width:420px;aspect-ratio:1/1;margin-inline:auto;overflow:hidden;border-radius:24px;border:1px solid var(--border);background:var(--card);padding:8px}
+   .avatar img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block}
+   section{padding:64px 0;border-top:1px solid var(--border)}
+   section:first-of-type{border-top:none}
+   h2{font-size:clamp(22px,3.4vw,30px);margin:0 0 18px}
+   .muted{color:var(--muted)}
+   .cards{display:grid;gap:12px}
+   @media (min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}
+   @media (min-width:980px){.cards.cols-3{grid-template-columns:repeat(3,1fr)}}
+   .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:0 1px 0 rgba(255,255,255,.02) inset}
+   .project{transition:transform .25s ease, box-shadow .25s ease}
+   .project:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+   .edu-item{color:var(--muted);font-weight:650}
+   footer{border-top:1px solid var(--border);padding:44px 0;background:#0a1021}
+   .row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+   .chips{display:flex;gap:8px;flex-wrap:wrap}
+   .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--border);border-radius:10px;color:var(--muted)}
+ </style>
+</head>
+<body>
+ <a href="#main" class="sr-only">Skip to content</a>
+ <header>
+   <div class="container nav">
+     <a class="brand" href="#top">
+       <span class="badge">DJ</span>
+       <span class="muted">Disha Jaiswal</span>
+     </a>
+     <nav class="menu">
+       <a href="#about">About</a>
+       <a href="#skills">Skills</a>
+       <a href="#projects">Projects</a>
+       <a href="#education">Education</a>
+       <a href="#contact">Contact</a>
+     </nav>
+     <a href="#contact" class="cta">Contact</a>
+   </div>
+ </header>
+
+ <main id="main">
+   <!-- Hero -->
+   <section class="hero">
+     <div class="container grid g-2">
+       <div>
+         <div class="chip">Open to opportunities</div>
+         <h1>Disha Jaiswal</h1>
+         <p class="subtitle">Web Developer</p>
+         <p class="lead">I build modern, minimal, and user-friendly web applications using HTML, CSS, and JavaScript. With 1 year in the BPO sector (Jio BP) handling email and chat support, I bring strong communication, problem-solving, and client-handling skills.</p>
+         <div class="actions">
+           <a href="#projects" class="btn primary">View Projects →</a>
+           <a href="#contact" class="btn ghost">Contact Me</a>
+         </div>
+       </div>
+       <div>
+         <div class="avatar">
+           <img src="https://i.postimg.cc/wvS71JfT/Whats-App-Image-2025-09-01-at-10-08-52-AM.jpg" alt="Portrait of Disha Jaiswal" loading="lazy" />
+         </div>
+       </div>
+     </div>
+   </section>
+
+   <!-- About -->
+   <section id="about">
+     <div class="container">
+       <h2>About Me</h2>
+       <p class="muted">I am a passionate Web Developer with a strong foundation in HTML, CSS, and JavaScript. I also have 1 year of BPO experience specializing in client interactions through email and chat support for Jio BP.</p>
+       <p class="muted">This sharpened my communication, problem-solving, and client-handling skills. I enjoy building modern, minimal, and user-friendly web apps that are both functional and impactful.</p>
+     </div>
+   </section>
+
+   <!-- Skills -->
+   <section id="skills">
+     <div class="container">
+       <h2>Skills</h2>
+       <div class="cards cols-3">
+         <div class="card"><strong>HTML</strong></div>
+         <div class="card"><strong>CSS</strong></div>
+         <div class="card"><strong>JavaScript</strong></div>
+         <div class="card"><strong>Email & Chat Support</strong></div>
+         <div class="card"><strong>Client Handling</strong></div>
+         <div class="card"><strong>Problem Solving</strong></div>
+         <div class="card"><strong>Adaptability</strong></div>
+         <div class="card"><strong>Team Collaboration</strong></div>
+       </div>
+     </div>
+   </section>
+
+   <!-- Projects -->
+   <section id="projects">
+     <div class="container">
+       <h2>Projects</h2>
+       <div class="cards">
+         <article class="card project">
+           <h3>Client Communications – Jio BP</h3>
+           <p class="muted">Handled client email and chat communications, ensuring customer satisfaction and timely issue resolution. Strengthened client-handling and communication skills.</p>
+         </article>
+         <article class="card project">
+           <h3>Interactive & Responsive Web Pages</h3>
+           <p class="muted">Built interactive, responsive pages using HTML, CSS, and JavaScript with a focus on clean UI, accessibility, and performance.</p>
+         </article>
+       </div>
+     </div>
+   </section>
+
+   <!-- Education -->
+   <section id="education">
+     <div class="container">
+       <h2>Education</h2>
+       <div class="cards">
+         <div class="card"><p class="edu-item">B.Sc. (Bachelor of Science) – Completed</p></div>
+         <div class="card"><p class="edu-item">Diploma in Radiology – Completed</p></div>
+         <div class="card"><p class="edu-item">12th (Intermediate): 74%</p></div>
+         <div class="card"><p class="edu-item">10th (Matriculation): 71.8%</p></div>
+       </div>
+     </div>
+   </section>
+
+   <!-- Contact -->
+   <section id="contact">
+     <div class="container">
+       <h2>Contact</h2>
+       <div class="chips">
+         <span class="chip">📩 Email</span>
+         <span class="chip">📱 Phone</span>
+         <span class="chip">🌐 Portfolio</span>
+       </div>
+     </div>
+   </section>
+ </main>
+
+ <footer>
+   <div class="container row">
+     <p class="muted">© <span id="y"></span> Disha Jaiswal</p>
+     <div class="chips">
+       <span class="chip">Modern, minimal, user-friendly</span>
+     </div>
+   </div>
+ </footer>
+ <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
